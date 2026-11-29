@@ -671,5 +671,85 @@
     "priceAUD": 130000,
     "sold": true,
     "img": "images/driftwood-cable-dress-hanger.jpg"
+  },
+  {
+    "id": "cognac-bell-sleeve-tunic",
+    "no": 36,
+    "displayOrder": 36,
+    "zh": "干邑棕喇叭袖长衫",
+    "en": "Cognac Bell-Sleeve Tunic",
+    "catZh": "毛衣 · 马海毛混纺",
+    "catEn": "Sweater · Mohair Blend",
+    "descZh": "长款A字一字领毛衣，长而舒展的喇叭袖，下摆微微外扩，饰以两道凸纹边；松软通透的针法，带琥珀色点缀的混色干邑棕。腰带仅作搭配展示，不含。",
+    "descEn": "A long, A-line boat-neck sweater with sweeping bell sleeves and a softly flaring hem traced with twin ridged bands, knit in a loose, airy gauge of heathered cognac brown flecked with amber. Belt shown for styling only, not included.",
+    "colourNameZh": "干邑棕",
+    "colourNameEn": "Cognac",
+    "swatch": "#AD7954",
+    "images": {
+      "hanger": "images/cognac-bell-sleeve-tunic-hanger.jpg"
+    },
+    "priceAUD": 98000,
+    "sold": false,
+    "img": "images/cognac-bell-sleeve-tunic-hanger.jpg"
+  },
+  {
+    "id": "meadow-bell-sleeve-boatneck",
+    "no": 37,
+    "displayOrder": 37,
+    "zh": "青草绿喇叭袖一字领衫",
+    "en": "Meadow Bell-Sleeve Boat-Neck",
+    "catZh": "毛衣 · 马海毛混纺",
+    "catEn": "Sweater · Mohair Blend",
+    "descZh": "短款一字领，领口宽阔，长而夸张的喇叭袖，轻薄通透的针法，明亮清新的青草绿。",
+    "descEn": "A cropped boat-neck with a wide, open neckline and long, dramatically flared bell sleeves, knit in a sheer, open gauge, in a bright, fresh meadow green.",
+    "colourNameZh": "青草绿",
+    "colourNameEn": "Meadow",
+    "swatch": "#6B8F63",
+    "images": {
+      "hanger": "images/meadow-bell-sleeve-boatneck-hanger.jpg"
+    },
+    "priceAUD": 59000,
+    "sold": false,
+    "img": "images/meadow-bell-sleeve-boatneck-hanger.jpg"
+  },
+  {
+    "id": "flamingo-bell-sleeve-boatneck",
+    "no": 38,
+    "displayOrder": 38,
+    "zh": "火烈鸟粉喇叭袖一字领衫",
+    "en": "Flamingo Bell-Sleeve Boat-Neck",
+    "catZh": "毛衣 · 马海毛混纺",
+    "catEn": "Sweater · Mohair Blend",
+    "descZh": "短款一字领，长喇叭袖，下摆随性微波，轻盈透光的针法，温暖甜润的火烈鸟粉。",
+    "descEn": "A cropped boat-neck with long flared bell sleeves and a gently wavering hem, knit in a light, see-through gauge, in a warm, sugared flamingo pink.",
+    "colourNameZh": "火烈鸟粉",
+    "colourNameEn": "Flamingo",
+    "swatch": "#DA7889",
+    "images": {
+      "hanger": "images/flamingo-bell-sleeve-boatneck-hanger.jpg"
+    },
+    "priceAUD": 59000,
+    "sold": false,
+    "img": "images/flamingo-bell-sleeve-boatneck-hanger.jpg"
+  },
+  {
+    "id": "powder-blue-eyelet-boatneck",
+    "no": 39,
+    "displayOrder": 39,
+    "zh": "粉蓝眼孔一字领衫",
+    "en": "Powder Blue Eyelet Boat-Neck",
+    "catZh": "毛衣 · 马海毛混纺",
+    "catEn": "Sweater · Mohair Blend",
+    "descZh": "短款一字领，肩部散落眼孔镂空，长喇叭袖，下摆为利落的收边；柔软通透的针法，清冷的粉蓝。",
+    "descEn": "A cropped boat-neck with a scatter of eyelets across the shoulders, long fluted bell sleeves and a neatly banded hem, knit in a soft, open gauge, in a cool, powdery blue.",
+    "colourNameZh": "粉蓝",
+    "colourNameEn": "Powder Blue",
+    "swatch": "#8896B6",
+    "images": {
+      "hanger": "images/powder-blue-eyelet-boatneck-hanger.jpg"
+    },
+    "priceAUD": 68000,
+    "sold": false,
+    "img": "images/powder-blue-eyelet-boatneck-hanger.jpg"
   }
 ]
