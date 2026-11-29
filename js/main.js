@@ -19,7 +19,7 @@
    Each entry:
      id            unique slug, e.g. "oat-crewneck"
      no            catalogue number shown on the page (integer, e.g. N° 018)
-     displayOrder  sort position in the ledger (integer) — independent of "no"
+     displayOrder  sort position in the ledger (integer) — sorted descending: highest displayOrder renders first; default = no
      zh / en       piece name
      catZh / catEn category + material line
      descZh / descEn   short description
@@ -202,7 +202,7 @@ function renderLedger(){
     return;
   }
 
-  PRODUCTS.sort((a, b) => a.displayOrder - b.displayOrder);
+  PRODUCTS.sort((a, b) => b.displayOrder - a.displayOrder);
 
   ledger.innerHTML = PRODUCTS.map(p => {
     const hasPrice = typeof p.priceAUD === 'number' && p.priceAUD > 0;
