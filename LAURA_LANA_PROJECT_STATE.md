@@ -50,7 +50,7 @@
 
 **当前共 28 件真实作品**（no:1–28，其中 no:15–28 是第二批新品，images 已入库，价格已设，且这批**全部标记为已被珍藏 / sold:true**，即这14件目前只做陈列展示、不接受购买）。第一批 no:1–14 里除已标注的以外均可购买。
 
-**分类**：Sweater / Skirt / Top / Dress / Set（两件套，如 charcoal-knit-set / cornflower-knit-set），均为 "· Pure Italian Mohair"（中文 "· 意大利马海毛纯织"）。
+**分类**：Sweater / Skirt / Top / Dress / Set（两件套，如 charcoal-knit-set / cornflower-knit-set），均为 "· Italian Silk Kid Mohair"（中文 "· 意大利真丝幼马海毛纯织"）。
 
 **价格由 Laura 直接决定，会不定期调整**——每次调价都是"改 `priceAUD` 字段 + git diff 核对 + git push"，只改目标字段，避免误改到其他商品。截至目前已经过多轮调价，具体数值以 `data/products.json` 实际内容为准，不在本文档里逐条列出（避免文档很快过时）。
 
