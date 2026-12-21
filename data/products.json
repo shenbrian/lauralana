@@ -649,7 +649,7 @@
       "hanger": "images/moss-bell-sleeve-boatneck-hanger.jpg"
     },
     "priceAUD": 58000,
-    "sold": false,
+    "sold": true,
     "img": "images/moss-bell-sleeve-boatneck-hanger.jpg"
   },
   {
@@ -729,7 +729,7 @@
       "hanger": "images/flamingo-bell-sleeve-boatneck-hanger.jpg"
     },
     "priceAUD": 59000,
-    "sold": false,
+    "sold": true,
     "img": "images/flamingo-bell-sleeve-boatneck-hanger.jpg"
   },
   {
