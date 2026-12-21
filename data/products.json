@@ -751,5 +751,65 @@
     "priceAUD": 68000,
     "sold": false,
     "img": "images/powder-blue-eyelet-boatneck-hanger.jpg"
+  },
+  {
+    "id": "mauve-diagonal-cable-dress",
+    "no": 40,
+    "displayOrder": 40,
+    "zh": "藕荷斜纹绞花连衣裙",
+    "en": "Mauve Diagonal-Cable Dress",
+    "catZh": "连衣裙 · 意大利真丝幼马海毛手织",
+    "catEn": "Dress · Italian Silk Kid Mohair",
+    "descZh": "长款连衣裙，柔软的堆堆领缀以镂空花瓣纹，七分灯笼袖收于窄口，斜向绞花横贯衣身，下摆外扩、错落不齐；朦胧通透的针法，淡雅的藕荷色。",
+    "descEn": "A long, flowing dress with a soft funnel neck traced in open lace petals, three-quarter balloon sleeves gathered into narrow cuffs, and diagonal cables sweeping across the body to a flared, uneven hem, knit in a hazy, sheer gauge, in a pale, powdery mauve.",
+    "colourNameZh": "藕荷色",
+    "colourNameEn": "Mauve",
+    "swatch": "#C3B1B1",
+    "images": {
+      "hanger": "images/mauve-diagonal-cable-dress-hanger.jpg"
+    },
+    "priceAUD": 138000,
+    "sold": true,
+    "img": "images/mauve-diagonal-cable-dress-hanger.jpg"
+  },
+  {
+    "id": "candy-pink-short-sleeve-boatneck",
+    "no": 41,
+    "displayOrder": 41,
+    "zh": "糖果粉短袖一字领衫",
+    "en": "Candy Pink Short-Sleeve Boat-Neck",
+    "catZh": "毛衣 · 意大利真丝幼马海毛手织",
+    "catEn": "Sweater · Italian Silk Kid Mohair",
+    "descZh": "短款一字领短袖衫，领口宽阔，廓形方正，下摆微微起伏；平针织就，轻薄透光，甜美的糖果粉。",
+    "descEn": "A cropped, boxy boat-neck with a wide, open neckline, short sleeves and a softly wavering hem, knit in plain, see-through stockinette, in a sweet candy pink.",
+    "colourNameZh": "糖果粉",
+    "colourNameEn": "Candy Pink",
+    "swatch": "#C78693",
+    "images": {
+      "hanger": "images/candy-pink-short-sleeve-boatneck-hanger.jpg"
+    },
+    "priceAUD": 45000,
+    "sold": true,
+    "img": "images/candy-pink-short-sleeve-boatneck-hanger.jpg"
+  },
+  {
+    "id": "ivory-diagonal-cable-crop",
+    "no": 42,
+    "displayOrder": 42,
+    "zh": "象牙白斜纹绞花短款衫",
+    "en": "Ivory Diagonal-Cable Crop",
+    "catZh": "毛衣 · 意大利真丝幼马海毛手织",
+    "catEn": "Sweater · Italian Silk Kid Mohair",
+    "descZh": "短款毛衣，斜向绞花缠绕衣身，长灯笼袖收于窄口，领口收一道窄边；轻盈通透的针法，柔和的象牙白。",
+    "descEn": "A cropped sweater with diagonal cables twisting across the body and long balloon sleeves gathered into slim cuffs, finished with a narrow neckband, knit in a fine, airy gauge, in a soft ivory.",
+    "colourNameZh": "象牙白",
+    "colourNameEn": "Ivory",
+    "swatch": "#C5C4C2",
+    "images": {
+      "hanger": "images/ivory-diagonal-cable-crop-hanger.jpg"
+    },
+    "priceAUD": 68000,
+    "sold": true,
+    "img": "images/ivory-diagonal-cable-crop-hanger.jpg"
   }
 ]
